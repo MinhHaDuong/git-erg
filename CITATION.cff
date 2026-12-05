@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "git-erg"
+type: software
+abstract: "An issue tracker that's just files in your repo — offline, agent-native, zero-install."
+authors:
+  - family-names: "Ha-Duong"
+    given-names: "Minh"
+repository-code: "https://github.com/MinhHaDuong/git-erg"
+license: MIT
+keywords:
+  - idh-infrastructure
