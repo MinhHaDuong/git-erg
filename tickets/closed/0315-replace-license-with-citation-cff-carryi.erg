@@ -2,13 +2,15 @@
 Title: Replace LICENSE with CITATION.cff carrying the idh-infrastructure keyword
 Created: 2026-12-05
 Author: Claude
-Label: deferred
+Closed: CITATION.cff replaces LICENSE; MIT text in README section License
 
 --- log ---
 2026-12-05T14:10Z Claude created
 2026-12-05T14:10Z MinhHaDuong note filed from padme 0119
 2026-12-05T14:10Z MinhHaDuong accepted on the author's direct order (padme session, 2026-12-05). Premise checks: (1) facts: no CITATION.cff or repository keyword exists here; LICENSE presence read from the tree; (2) duplicates: none open; (3) ownership: this repository owns its root files; (4) rulings: author's forge-independence and no-root-growth rulings, recorded in the padme design note.
 2026-12-05T14:10Z MinhHaDuong label deferred
+2026-12-05T17:43Z MinhHaDuong unlabel deferred
+2026-12-05T17:44Z MinhHaDuong closed — CITATION.cff replaces LICENSE; MIT text in README section License
 
 --- body ---
 ## Context
@@ -21,8 +23,8 @@ repository's one-line description, and its `keywords` include
 in local checkouts. Deferred by the author to a later day.
 
 ## Exit criteria
-- [ ] `CITATION.cff` at the repository root, valid CFF 1.2.0 (`cffconvert --validate` or equivalent)
-- [ ] `CITATION.cff` replaces `LICENSE` (author, 2026-12-05): `license: MIT` and the copyright holder carried over, `LICENSE` deleted, so the root file count does not grow
-- [ ] README § License and any other reference to `LICENSE` point to `CITATION.cff`; the MIT notice condition (copyright and permission notice in copies) is still met, or the author is asked
-- [ ] `abstract`: one line saying what the repository is
-- [ ] `keywords` includes `idh-infrastructure`
+- [x] `CITATION.cff` at the repository root, valid CFF 1.2.0 (`cffconvert --validate` or equivalent)
+- [x] `CITATION.cff` replaces `LICENSE` (author, 2026-12-05): `license: MIT` and the copyright holder carried over, `LICENSE` deleted, so the root file count does not grow
+- [x] README § License and any other reference to `LICENSE` point to `CITATION.cff`; the MIT notice condition (copyright and permission notice in copies) is still met, or the author is asked
+- [x] `abstract`: one line saying what the repository is
+- [x] `keywords` includes `idh-infrastructure`
